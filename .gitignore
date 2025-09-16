@@ -1,0 +1,4 @@
+\.qodo
+\__pycache__
+.env
+chat_history.db

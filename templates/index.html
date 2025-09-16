@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Library Book Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Library Book Helper</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 School Library Book Assistant</h1>
+            <p>Ask me anything about books in our school library! I'm here to help students from grades 1-12.</p>
+        </header>
+        
+        <div class="chat-container">
+            <div id="chat-history" class="chat-history"></div>
+            
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Ask about a book, author, or genre..." autocomplete="off">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+        
+        <div class="history-panel">
+            <button id="toggle-history">View Chat History</button>
+            <div id="history-list" class="history-list"></div>
+        </div>
+        
+        <footer>
+            <p>Helping students discover great books since 2024 • All responses tailored for grades 1-12</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
